@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDEX: THE LAST ASSAULT — Официальный сайт</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Roboto:wght@300;400;500&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #05050a;
+            color: #e0f0ff;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(0, 80, 180, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(0, 40, 120, 0.1) 0%, transparent 50%),
+                linear-gradient(180deg, #05050a 0%, #0a0a18 100%);
+            z-index: -1;
+        }
+
+        header {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(to bottom, rgba(5,5,10,0.2), rgba(5,5,10,0.95));
+        }
+
+        .logo {
+            max-width: 480px;
+            width: 90%;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 35px rgba(0, 180, 255, 0.7));
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2rem, 6vw, 3.8rem);
+            font-weight: 900;
+            letter-spacing: 6px;
+            color: #00c8ff;
+            text-shadow: 0 0 25px rgba(0, 200, 255, 0.8), 0 0 50px rgba(0, 150, 255, 0.4);
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.15rem;
+            color: #88ccff;
+            letter-spacing: 8px;
+            margin-bottom: 35px;
+            text-shadow: 0 0 15px rgba(0, 180, 255, 0.5);
+        }
+
+        .release-badge {
+            display: inline-block;
+            background: linear-gradient(90deg, #003366, #0066aa);
+            border: 1px solid #00aaff;
+            padding: 16px 42px;
+            border-radius: 4px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #fff;
+            box-shadow: 0 0 30px rgba(0, 150, 255, 0.5);
+            margin-bottom: 45px;
+            letter-spacing: 2px;
+        }
+
+        .release-badge span {
+            color: #00ffcc;
+            text-shadow: 0 0 12px rgba(0, 255, 200, 0.6);
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: #88ccff;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            padding: 10px 18px;
+            border: 1px solid transparent;
+            border-radius: 3px;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+            border-color: #00aaff;
+            background: rgba(0, 100, 200, 0.25);
+            box-shadow: 0 0 15px rgba(0, 150, 255, 0.3);
+        }
+
+        section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 70px 24px;
+        }
+
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.9rem;
+            color: #00c8ff;
+            margin-bottom: 28px;
+            letter-spacing: 4px;
+            text-align: center;
+            text-shadow: 0 0 20px rgba(0, 200, 255, 0.5);
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 90px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #00aaff, transparent);
+            margin: 14px auto 0;
+        }
+
+        .plot {
+            background: rgba(8, 18, 38, 0.75);
+            border: 1px solid rgba(0, 130, 220, 0.35);
+            border-radius: 10px;
+            padding: 42px;
+            font-size: 1.08rem;
+            line-height: 1.85;
+            color: #cce6ff;
+            box-shadow: 0 0 40px rgba(0, 60, 140, 0.15);
+        }
+
+        .plot p {
+            margin-bottom: 18px;
+        }
+
+        .plot strong {
+            color: #00e5ff;
+            text-shadow: 0 0 8px rgba(0, 229, 255, 0.3);
+        }
+
+        .plot .dialogue {
+            color: #aaddff;
+            font-style: italic;
+            margin-left: 12px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            border: 1px solid rgba(0, 140, 220, 0.45);
+            background: #0a1525;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 35px rgba(0, 120, 220, 0.35);
+        }
+
+        .gallery-item img,
+        .gallery-item video {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .gallery-item video {
+            background: #000;
+        }
+
+        .gallery-item .caption {
+            padding: 12px 16px;
+            font-size: 0.9rem;
+            color: #88bbdd;
+            background: rgba(0, 15, 35, 0.92);
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .video-full {
+            width: 100%;
+            max-width: 900px;
+            margin: 30px auto;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 160, 255, 0.5);
+            box-shadow: 0 0 50px rgba(0, 100, 200, 0.35);
+        }
+
+        .platforms {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .platform-card {
+            text-align: center;
+            background: rgba(8, 20, 45, 0.7);
+            border: 1px solid rgba(0, 140, 220, 0.4);
+            border-radius: 12px;
+            padding: 30px 40px;
+            min-width: 200px;
+            transition: all 0.3s;
+        }
+
+        .platform-card:hover {
+            border-color: #00c8ff;
+            box-shadow: 0 0 25px rgba(0, 180, 255, 0.3);
+        }
+
+        .platform-icon {
+            font-size: 3.2rem;
+            margin-bottom: 12px;
+            filter: drop-shadow(0 0 12px rgba(0, 200, 255, 0.6));
+        }
+
+        .platform-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            color: #00c8ff;
+            margin-bottom: 6px;
+            letter-spacing: 2px;
+        }
+
+        .platform-year {
+            font-size: 0.95rem;
+            color: #88aacc;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px;
+            border-top: 1px solid rgba(0, 80, 150, 0.35);
+            color: #6688aa;
+            font-size: 0.95rem;
+        }
+
+        footer .big {
+            font-family: 'Orbitron', sans-serif;
+            color: #00c8ff;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            letter-spacing: 4px;
+            text-shadow: 0 0 20px rgba(0, 200, 255, 0.5);
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 150, 255, 0.4), transparent);
+            margin: 20px auto 40px;
+            max-width: 600px;
+        }
+
+        @media (max-width: 700px) {
+            .plot {
+                padding: 26px;
+            }
+            nav {
+                gap: 10px;
+            }
+            .platforms {
+                gap: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="media/1000030351.png" alt="INDEX Logo" class="logo">
+    <h1>INDEX</h1>
+    <div class="subtitle">THE LAST ASSAULT</div>
+    
+    <div class="release-badge">
+        РЕЛИЗ — <span>4 СЕНТЯБРЯ 2029</span>
+    </div>
+
+    <nav>
+        <a href="#tla">THE LAST ASSAULT</a>
+        <a href="#index1">INDEX 1</a>
+        <a href="#tla2">THE LAST ASSAULT 2</a>
+        <a href="#release">РЕЛИЗ</a>
+    </nav>
+</header>
+
+<!-- ===================== INDEX: THE LAST ASSAULT ===================== -->
+<section id="tla">
+    <h2>INDEX: THE LAST ASSAULT</h2>
+    <div class="plot">
+        <p><strong>Город Новоград. Утро.</strong></p>
+
+        <p>Дверь подъезда медленно открылась. 106 вышел наружу, придерживая дверь плечом. Прохладный утренний воздух сразу ударил в лицо. Над городом светило солнце, а небо было почти чистым. Только далеко впереди возвышалась огромная башня Эльтрисы. Вокруг неё медленно рос прозрачный энергетический купол. Он ещё не был завершён, поэтому по поверхности время от времени проходили голубые волны света.</p>
+
+        <p>По улицам спокойно ехали автомобили, люди спешили на работу, над дорогами летали гражданские дроны-доставщики. Никто не обращал внимания на башню — все уже привыкли к её строительству.</p>
+
+        <p>Возле подъезда стоял чёрный велосипед. 106 подошёл к нему, проверил давление в колёсах, перекинул ногу через раму и уже собирался ехать, как в кармане завибрировал телефон. На экране высветилось имя друга. 106 сразу ответил.</p>
+
+        <p class="dialogue">106: — Да?</p>
+        <p>На другом конце несколько секунд было слышно только тяжёлое дыхание. Потом раздался знакомый голос.</p>
+        <p class="dialogue">Друг: — Ты сейчас занят?</p>
+        <p class="dialogue">106: — Как раз собирался к тебе.</p>
+        <p class="dialogue">Друг: — Отлично. Тогда быстрее.</p>
+        <p class="dialogue">106: — Что случилось?</p>
+        <p>Друг некоторое время молчал. Слышался стук клавиатуры. Будто он что-то проверял. Потом ответил спокойнее.</p>
+        <p class="dialogue">Друг: — Я был возле незавершённой части щита. Поймал какой-то неизвестный сигнал. После него появился сильный ветер. Очень сильный.</p>
+
+        <p>106 посмотрел на башню. С этого расстояния она выглядела абсолютно спокойно. Он направился к другу.</p>
+
+        <p>В квартире друга царил беспорядок. Ноутбуки, карты башни, записи сигналов. Друг показал запись: по щиту проходит красная волна, после которой поднимается мощный ветер. Это не испытания.</p>
+
+        <p>Друг достаёт военное снаряжение и меха-перчатки с энергетическими излучателями. 106 надевает их и впервые пробует протокол: притяжение, электрический разряд и адаптивную слизь — <strong>протокол МЕЗА</strong>.</p>
+
+        <p>Внезапно по всему городу объявляют тревогу. Роботы получают внешний приказ: «Уничтожение людей». Гигантская механическая рука пронзает квартиру. Дом обрушивается. 106 падает сквозь этажи и теряет сознание.</p>
+
+        <p>Он приходит в себя уже с активированным протоколом МЕЗА. Его находят мехи <strong>184</strong> и другие. Город охвачен войной. Вместе с 184 он пробивается через улицы, уничтожая вражеских мехов.</p>
+
+        <p>Они добираются до музея наземной и летательной военной техники. Там их встречает робот-экскурсовод. После получения сигнала он переходит в боевой режим и начинает активировать экспонаты. 106 уничтожает технику одну за другой.</p>
+
+        <p>С помощью 184 они открывают ангар и забирают «Страж» — мощный боевой корабль. На пути к башне Эльтрисы их сбивают. 106 и 184 выживают и продолжают путь.</p>
+
+        <p>Внутри башни они устраивают засаду и отбивают у врагов украденный атомный реактор. В финальной схватке 184 получает тяжёлое ранение, а 106 в одиночку прорывается к «Стражу», возвращает реактор и срывает план противника.</p>
+
+        <p>Но это ещё не конец. В башне остаётся ещё один вражеский мех. 106 выслеживает его и уничтожает.</p>
+
+        <p style="margin-top: 28px; font-style: italic; color: #88ccff; text-align: center;">ПРОДОЛЖЕНИЕ СЛЕДУЕТ...</p>
+    </div>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <video src="media/1000030358.mp4" controls muted loop></video>
+            <div class="caption">Цель: добраться до Стража</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000030356.png" alt="Главное меню">
+            <div class="caption">Главное меню</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000030351.png" alt="Логотип INDEX">
+            <div class="caption">Официальный логотип</div>
+        </div>
+        <div class="gallery-item">
+            <video src="media/1000030541.mp4" controls muted loop></video>
+            <div class="caption">Бой с титаном в ангаре</div>
+        </div>
+        <div class="gallery-item">
+            <video src="media/1000030359.mp4" controls muted loop></video>
+            <div class="caption">Коридор и кабина Стража</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000030337.png" alt="Вид из кабины">
+            <div class="caption">Вид на башню из кабины</div>
+        </div>
+        <div class="gallery-item">
+            <video src="media/1000030361.mp4" controls muted loop></video>
+            <div class="caption">Активация протокола МЕЗА</div>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ===================== INDEX 1 ===================== -->
+<section id="index1">
+    <h2>INDEX 1</h2>
+    <div class="plot">
+        <p><strong>До событий «The Last Assault».</strong></p>
+
+        <p>Отряд мехов №6.1 получает приказ: провести разведку и зачистку сектора возле строящейся башни Эльтрисы. В составе: 106, 184, 112, 130, 118 и другие.</p>
+
+        <p>На орбите находится тяжёлый транспортный корабль «Кит» (KIIT / Whale). С него вылетают Стражи — боевые десантные машины. Отряд высаживается и начинает продвижение.</p>
+
+        <p>В одном из комплексов происходит столкновение с вражескими мехами и неизвестной биомеханической угрозой. Появляется <strong>Элонг</strong> — боевая особь, сочетающая живую слизь с энергетическими технологиями. Он способен удлинять конечности, формировать энергетические клинки и регенерировать.</p>
+
+        <p>Бойцы сражаются в тёмных коридорах, на платформах вокруг энергетических колонн, в серверных блоках. 118 получает тяжёлое ранение при попытке скачать данные с серверов Нексуса. Передача данных идёт под огнём.</p>
+
+        <p>130 и 112 прикрывают группу в бою с титаном «Гнилой Страж». Ядро противника открывается лишь на короткое время. Бойцы вынуждены искать уязвимые точки под постоянным давлением.</p>
+
+        <p>В конце миссии часть отряда эвакуируется на Страже. 106 и 184 остаются прикрывать отход. На горизонте уже видна башня Эльтрисы и незавершённый планетарный щит.</p>
+
+        <p style="margin-top: 24px; color: #88ccff; font-style: italic;">События Index 1 закладывают основу всего, что произойдёт позже.</p>
+    </div>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <video src="media/1000030698.mp4" controls muted loop></video>
+            <div class="caption">Корабль «Кит» и Стражи</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029353.png" alt="Комната управления индексами">
+            <div class="caption">К.У.И. — Комната управления индексами</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029348.png" alt="Отряд 6.1">
+            <div class="caption">Отряд 6.1 перед миссией</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029357.png" alt="Подлёт к башне">
+            <div class="caption">Подлёт к башне Эльтрисы</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029330.png" alt="Титан Гнилой Страж">
+            <div class="caption">Бой с титаном «Гнилой Страж»</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029359.png" alt="Титан и корабль">
+            <div class="caption">Титан рядом с кораблём</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000029360.png" alt="Передача данных">
+            <div class="caption">Передача данных с серверов</div>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ===================== INDEX: THE LAST ASSAULT 2 ===================== -->
+<section id="tla2">
+    <h2>INDEX: THE LAST ASSAULT 2</h2>
+    <div class="plot">
+        <p><strong>Эпилог и продолжение.</strong></p>
+
+        <p>После событий в Новограде 106 сидит в «Страже» рядом с майором. Корабль снижается у старого транспортного узла. Там стоит чёрная гражданская машина.</p>
+
+        <p class="dialogue">Майор: — Дальше я не еду. Мне нужно остаться здесь.</p>
+        <p>Он протягивает 106 чёрный чемодан.</p>
+        <p class="dialogue">Майор: — Откроешь, когда пересечёте границу другого города. Не раньше.</p>
+        <p class="dialogue">Майор: — Живи.</p>
+
+        <p>106 садится в машину. Автопилот трогается. На границе он открывает чемодан. Внутри:</p>
+        <ul style="margin: 15px 0 15px 25px; color: #aaddff;">
+            <li>Шлем 184 (с засохшей фиолетовой слизью справа)</li>
+            <li>Его пистолет (новый окрас — скин за прохождение)</li>
+            <li>Чёрная симка входа в мех</li>
+        </ul>
+
+        <p>106 достаёт свою симку из разбитого шлема и вставляет её в шлем 184.</p>
+        <p class="dialogue">Система: — Обнаружен вход нового пользователя. Статус: мех №106. Отряд мехов №6.1. Вход установлен. Приятного задания, мех 106.</p>
+
+        <p>106 надел шлем 184. Слегка опустил голову и посмотрел прямо в камеру. В руках — дробовик 112. Тишина.</p>
+
+        <p>Позже отряд снова сталкивается с Элонгом в разрушенных руинах. Фиолетовая энергия, энергетические клинки, молнии. 112, 106 и другие ведут огонь, пока один из бойцов пытается сократить дистанцию в ближний бой.</p>
+
+        <p>В одном из коридоров 106 находит заражённого 184. Фиолетовая слизь покрывает броню. 106 вынужден нажать на спусковой крючок. После выстрела остаётся только тишина и капля слизи на полу, которая едва заметно шевелится.</p>
+
+        <p style="margin-top: 28px; text-align: center; color: #00e5ff; font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">КОНЕЦ INDEX: THE LAST ASSAULT 2</p>
+    </div>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="media/1000029361.png" alt="Павший 118">
+            <div class="caption">После боя в серверной</div>
+        </div>
+        <div class="gallery-item">
+            <video src="media/1000030614.mp4" controls muted loop></video>
+            <div class="caption">Бой с Элонгом</div>
+        </div>
+        <div class="gallery-item">
+            <video src="media/1000030689.mp4" controls muted loop></video>
+            <div class="caption">106 и заражённый 184</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000030609.png" alt="Элонг">
+            <div class="caption">Существо: Элонг</div>
+        </div>
+        <div class="gallery-item">
+            <img src="media/1000030659.png" alt="106 с дробовиком">
+            <div class="caption">Мех 106 • Дробовик 112</div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px;">
+        <video class="video-full" src="media/1000030697.mp4" controls muted loop></video>
+        <p style="margin-top: 12px; color: #88aacc; font-family: 'Orbitron', sans-serif; letter-spacing: 1px;">Шлем 184</p>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ===================== RELEASE ===================== -->
+<section id="release">
+    <h2>РЕЛИЗ</h2>
+    <div style="text-align: center;">
+        <div class="release-badge" style="font-size: 1.5rem; margin-bottom: 50px;">
+            4 СЕНТЯБРЯ <span>2029</span>
+        </div>
+
+        <p style="font-size: 1.15rem; color: #aaccff; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Игра будет доступна на официальном сайте, а также на следующих платформах:
+        </p>
+
+        <div class="platforms">
+            <div class="platform-card">
+                <div class="platform-icon">🌐</div>
+                <div class="platform-name">САЙТ</div>
+                <div class="platform-year">2029</div>
+            </div>
+
+            <div class="platform-card">
+                <div class="platform-icon">
+                    <!-- Steam-like icon -->
+                    <svg width="56" height="56" viewBox="0 0 24 24" fill="#00c8ff">
+                        <path d="M12 2C6.48 2 2 6.48 2 12c0 4.84 3.44 8.87 8 9.8v-3.07c-2.4-.6-4.2-2.8-4.2-5.4 0-3.03 2.47-5.5 5.5-5.5s5.5 2.47 5.5 5.5c0 2.6-1.8 4.8-4.2 5.4v3.07c4.56-.93 8-4.96 8-9.8 0-5.52-4.48-10-10-10zm0 14.5c-2.48 0-4.5-2.02-4.5-4.5S9.52 7.5 12 7.5s4.5 2.02 4.5 4.5-2.02 4.5-4.5 4.5z"/>
+                    </svg>
+                </div>
+                <div class="platform-name">STEAM</div>
+                <div class="platform-year">в 2030</div>
+            </div>
+
+            <div class="platform-card">
+                <div class="platform-icon">
+                    <!-- Xbox-like icon -->
+                    <svg width="56" height="56" viewBox="0 0 24 24" fill="#00c8ff">
+                        <path d="M4.2 4.2c-2.9 2.9-2.9 7.7 0 10.6L12 22.6l7.8-7.8c2.9-2.9 2.9-7.7 0-10.6-2.9-2.9-7.7-2.9-10.6 0L12 12 4.2 4.2z"/>
+                        <circle cx="12" cy="12" r="3" fill="#05050a"/>
+                    </svg>
+                </div>
+                <div class="platform-name">XBOX S/X</div>
+                <div class="platform-year">в 2029</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="big">INDEX</div>
+    <div style="letter-spacing: 3px; margin-bottom: 8px;">THE LAST ASSAULT</div>
+    <div>Релиз — 4 сентября 2029</div>
+</footer>
+
+</body>
+</html>
